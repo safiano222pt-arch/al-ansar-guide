@@ -1,6 +1,6 @@
 # Guide de l’application Al’Ansar
 
-Version publique du guide de l’application de la pharmacie Al’Ansar (Niamey, Niger) :
+Version publique du guide de l’application de la pharmacie Al’Ansar (Tahoua, Niger) :
 à quoi sert chaque écran, qui fait quoi, une journée type au comptoir.
 
 **En ligne :** https://safiano222pt-arch.github.io/al-ansar-guide/
